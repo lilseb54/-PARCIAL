@@ -1,1 +1,1 @@
-# -PARCIAL
+# parcial-logica
